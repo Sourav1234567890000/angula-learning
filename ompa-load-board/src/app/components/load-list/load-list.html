@@ -1,0 +1,11 @@
+<p>Welcom to the list</p>
+
+<button (click)="getUsers()">Get user list</button>
+@for (user of users; track user.id) {
+    <p>{{ user.id }} - {{ user.name }} - {{ user.role }}</p>
+}
+
+<button (click)="getLoads()">Get Loads</button>
+@for (load of loads; track load.id) {
+    <p>{{ load.id }} - from {{ load.from }} -to {{ load.to }}</p>
+}

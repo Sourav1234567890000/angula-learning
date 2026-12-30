@@ -1,0 +1,12 @@
+{
+  "loads": [
+    { "id": "1", "from": "Dehradun", "to": "Delhi", "material": "Cement", "truckType": "14ft", "weightTons": 7, "price": 18000, "status": "open" },
+    { "id": "2", "from": "Haridwar", "to": "Chandigarh", "material": "FMCG", "truckType": "19ft", "weightTons": 9, "price": 16000, "status": "open" },
+    { "id": "3", "from": "Rishikesh", "to": "Meerut", "material": "Timber", "truckType": "14ft", "weightTons": 6, "price": 14000, "status": "booked" }
+  ],
+  "bookings": [],
+  "users": [
+    { "id": "1", "name": "Test Shipper", "role": "shipper" },
+    { "id": "2", "name": "Test Owner", "role": "owner" }
+  ]
+}

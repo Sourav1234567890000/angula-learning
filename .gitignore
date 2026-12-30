@@ -1,0 +1,28 @@
+# Dependencies
+**/node_modules/
+
+# Angular build and cache
+**/dist/
+**/.angular/
+**/out-tsc/
+
+# Testing and coverage
+**/coverage/
+**/test-results/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+
+# IDE and editor
+.idea/
+.history/
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db

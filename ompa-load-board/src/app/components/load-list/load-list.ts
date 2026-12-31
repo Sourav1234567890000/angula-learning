@@ -1,13 +1,17 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { FormsModule } from '@angular/forms';
+import { LoadCard } from '../load-card/load-card';
 
 @Component({
   selector: 'app-load-list',
+  standalone: true,
+  imports: [FormsModule, LoadCard],
   templateUrl: './load-list.html',
   styleUrl: './load-list.css'
 })
-export class LoadList {
 
+export class LoadList {
   private http = inject(HttpClient);
   users: any[] = [];
   loads: any[] = [];
@@ -44,5 +48,22 @@ export class LoadList {
       }
     })
   }
+
+  load: any[] = []
+  isShowDetails = signal(false)
+
+  bookLoad(id: string) {
+    console.log(id);
+    if (id !== '' && id !== null && id !== undefined) {
+      for (let l of this.loads) {
+        if (id === l.id) {
+          this.load.push(l)
+          this.isShowDetails.set(true)
+        }
+      }
+    }
+    console.log(this.load)
+  }
+
 
 }

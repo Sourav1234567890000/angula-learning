@@ -1,1 +1,33 @@
-<p>load-card works!</p>
+@for (l of loadData; track l.id) {
+    <div class="load-card">
+        <h3 class="load-card-heading">load-card</h3>
+        <div class="location">
+            <div class="from">
+                <h5>From </h5>
+                <span>{{ l.from }}</span>
+            </div>
+            <div class="to">
+                <h5>To </h5>
+                <span>{{ l.to }}</span>
+            </div>
+        </div>
+        <h4>info</h4>
+        <div class="info">
+            <p>material - {{ l.material }}</p>
+            <p>truckType - {{ l.truckType }}</p>
+            <p>weightTons - {{ l.weightTons }}</p>
+        </div>
+        <div class="footer">
+            <div class="status">
+                <h5>status 
+                    <span>{{ l.status }}</span>
+                </h5>
+            </div>
+            <div class="price">
+                <h5>Price 
+                    <span>{{ l.price }}</span>
+                </h5>
+            </div>
+        </div>
+    </div>
+} 

@@ -2,10 +2,26 @@
 
 <button (click)="getUsers()">Get user list</button>
 @for (user of users; track user.id) {
-    <p>{{ user.id }} - {{ user.name }} - {{ user.role }}</p>
+<p>
+    {{ user.id }} - {{ user.name }} - {{ user.role }}
+</p>
 }
+
 
 <button (click)="getLoads()">Get Loads</button>
 @for (load of loads; track load.id) {
-    <p>{{ load.id }} - from {{ load.from }} -to {{ load.to }}</p>
+<div class="loads-container">
+    <p>
+        from {{ load.from }} -to {{ load.to }}--
+        <span>Price {{ load.price }}</span>
+        <button (click)="bookLoad(load.id)">show details</button>
+    </p>
+</div>
 }
+
+@if (isShowDetails()) {
+    <app-load-card [loadData]="load"></app-load-card>
+}
+
+
+
